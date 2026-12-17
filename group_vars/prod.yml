@@ -1,0 +1,7 @@
+---
+smtp_relay_host: smtp.meudominiosecrettsteste.com.br
+smtp_relay_port: 587
+smtp_relay_user: notifications
+smtp_relay_password: "iXBik#vns1kiIeCRffaYae"
+
+backup_retention_days: 14
